@@ -1,0 +1,10 @@
+﻿**/node_modules/
+**/.next/
+**/bin/
+**/obj/
+**/.dart_tool/
+**/android/.gradle/
+**/android/app/build/
+**/android/build/
+**/*.log
+**/.DS_Store

@@ -1,0 +1,103 @@
+Royal Wing — Safe Asset Cleanup Report
+Date: 2026-07-22
+Scope: public/ assets only (no UI/layout/functionality changes)
+
+====================================================
+1. BACKUP LOCATION
+====================================================
+unused-assets-backup/
+  (original folder structure preserved, e.g. public/assets/..., public/assets/brands/...)
+
+Method: COPY only (never move/rename), then delete originals after verify.
+
+Backup file count: 46
+
+====================================================
+2. DELETED ASSETS (46) — zero code references
+====================================================
+
+OLD HERO / CAR VARIANTS (superseded by car-hero-nardo-v2.webp):
+- public/assets/car-hero.png
+- public/assets/car-hero.webp
+- public/assets/car-hero-front-left.webp
+- public/assets/car-hero-front-left-30.png
+- public/assets/car-hero-front-left-lights-on.png
+- public/assets/car-hero-front-left-lights-on.webp
+- public/assets/car-hero-front-right.webp
+- public/assets/car-hero-front-right-lights-on.webp
+- public/assets/car-hero-nardo-grey.png
+- public/assets/car-hero-nardo-grey.webp
+- public/assets/car-hero-nardo-v2.png
+- public/assets/car-hero-three-quarter.png
+
+UNUSED ROOT BRAND SVGs (site uses public/assets/brands/* instead):
+- public/assets/AstonMartin.svg
+- public/assets/Audi.svg
+- public/assets/Bentley.svg
+- public/assets/BMW.svg
+- public/assets/Ferrari.svg
+- public/assets/Ford.svg
+- public/assets/Honda.svg
+- public/assets/Lamborghini.svg
+- public/assets/McLaren.svg
+- public/assets/Nissan.svg
+- public/assets/Porsche.svg
+- public/assets/Toyota.svg
+- public/assets/logo-yellow.svg
+
+UNUSED ALTERNATE BRAND FORMATS (site uses the other format already referenced):
+- public/assets/brands/aston-martin.svg  (kept: aston-martin.png)
+- public/assets/brands/audi.png          (kept: audi.svg)
+- public/assets/brands/bentley.svg       (kept: bentley.png)
+- public/assets/brands/bmw.png           (kept: bmw.svg)
+- public/assets/brands/ferrari.svg       (kept: ferrari.png)
+- public/assets/brands/ford.png          (kept: ford.svg)
+- public/assets/brands/lamborghini.svg   (kept: lamborghini.png)
+- public/assets/brands/mclaren.svg       (kept: mclaren.png)
+- public/assets/brands/porsche.svg       (kept: porsche.png)
+
+OLD / UNUSED PAGE MEDIA:
+- public/assets/about-what-we-offer.webp
+- public/assets/carmate-garage-hero.avif
+- public/assets/CarSpaDetailing.avif
+- public/assets/MechanicalRepairsGeneralMaintenance.avif
+- public/assets/OilFluidServices.avif
+- public/assets/roadside-assistance.webp
+- public/assets/services-hero-nardo-garage.png  (kept: .webp)
+
+DEFAULT NEXT.JS STARTER SVGs (never referenced):
+- public/file.svg
+- public/globe.svg
+- public/next.svg
+- public/vercel.svg
+- public/window.svg
+
+====================================================
+3. ASSETS KEPT (65) — referenced in code
+====================================================
+Videos: 1.mp4–7.mp4, about.mp4, towe.mp4
+Hero: car-hero-nardo-v2.webp
+Logos: royal-wing-logo.png, footerlogo.png, Tabby-cropped.svg, Tamara.svg
+Brand studio cars: brand-*-studio.png
+Brand logos in use: brands/bmw.svg, audi.svg, porsche.png, ford.svg, bentley.png,
+  aston-martin.png, mclaren.png, ferrari.png, lamborghini.png
+Services (locales + manual): general-repair, brakes, oil-change, service-*, manual-01..13
+Pages: about-hero, contact-hero, contact-garage, services-hero-nardo-garage.webp
+Blog: blog1–blog8
+App icons (unchanged): app/icon.png, app/apple-icon.png
+
+====================================================
+4. VERIFICATION
+====================================================
+- Case-sensitive project-wide reference scan: JS/JSX/TS/TSX/CSS/JSON/config
+- Referenced asset paths missing on disk after cleanup: 0
+- npm run build: SUCCESS (Home, About, Services, Contact, Blog all generated)
+- No UI/layout/functionality code changes
+
+====================================================
+5. WHY EACH DELETED ASSET WAS UNUSED
+====================================================
+Every deleted file had ZERO string/path references across the codebase
+(case-sensitive match on filename and /assets/... paths). Active pages use
+alternate versions of the same assets (e.g. .webp instead of .png, brands/
+folder instead of root SVGs, nardo-v2 hero instead of older car-hero variants).

@@ -1,0 +1,52 @@
+---
+description: Royal Wing premium website design system, container, assets, and architecture rules
+alwaysApply: true
+---
+
+# Royal Wing Website — Project Rules
+
+This is NOT a clone. Build a new premium website combining competitor layout ideas with Royal Wing branding/content/colors (https://royalwing.org/).
+
+## Global container (required on every section)
+
+- Content width: **1400px**, centered
+- Prefer: `mx-auto w-[1400px] max-w-full` + consistent horizontal padding
+- Do NOT use `max-w-7xl`, 1100px, or 1440px containers
+- All sections must share the same left/right edges
+
+## Spacing
+
+- Section vertical padding: 30–60px
+- Heading → paragraph: 20–24px
+- Keep component gaps consistent
+
+## Architecture
+
+- One reusable component per section in `components/`
+- `app/page.tsx` only imports and renders components — no section markup
+- Build section-by-section; keep previous project section order
+- Complete one section before the next
+- Never redesign previously approved sections unless asked
+
+## Design system
+
+Keep one language for: radius, shadows, buttons, typography, icons, hovers, card spacing, container padding.
+
+## Images, videos & icons
+
+- Images: AI-generated only — never copy/download from competitors
+- Images may be inspired by competitors but must be unique
+- Match Royal Wing branding/palette; one consistent style site-wide
+  (modern corporate, premium, professional, clean lighting, photorealistic, consistent grading)
+- Never mix image styles
+- Videos: AI-generated or project assets only — never copy from competitors
+- Icons: Lucide React ONLY — consistent size, stroke, and palette colors
+
+## Motion & code
+
+- Minimal animations; only when asked; subtle hovers only
+- React + Next.js + Tailwind; no inline styles; no duplicated code
+
+## Before any new section
+
+Match existing container, spacing, typography, and design system so it connects visually with the rest of the site. Combine multi-site inspiration with Royal Wing branding — never look copied from one website.
