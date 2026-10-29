@@ -1,0 +1,6 @@
+{
+  "name": "SiteLedger - Construction Accounting",
+  "description": "Clean, practical single-user construction cash book and ledger accounting system for projects and sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

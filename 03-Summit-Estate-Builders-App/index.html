@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summit Estate & Builders Bahawalpur</title>
+    <meta name="description" content="Summit Estate & Builders Bahawalpur - Construction Cash Book, Ledger & Site Accounting System." />
+    <meta property="og:title" content="Summit Estate & Builders Bahawalpur" />
+    <meta property="og:description" content="Summit Estate & Builders Bahawalpur - Construction Cash Book, Ledger & Site Accounting System." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/logo-Photoroom.png" />
+
+    <!-- Google Fonts: Sora, Great Vibes, Allura, Alex Brush, Dancing Script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Marck+Script&family=Sora:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <link rel="stylesheet" href="/src/css/mobile.css" />
+    <link rel="stylesheet" href="/src/css/auth.css" />
+  </head>
+  <body>
+    <!-- Authentication Gatekeeper Overlay Host (Blocks dashboard flash before login) -->
+    <div id="auth-overlay"></div>
+
+    <div class="app-layout">
+      <!-- Left Sidebar (250px) -->
+      <aside class="sidebar" id="app-sidebar">
+        <div class="sidebar-header">
+          <div class="brand-logo">
+            <div class="brand-icon">
+              <img src="/logo-Photoroom.png" alt="Summit Estate & Builders Logo" class="brand-logo-img" />
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">Summit Estate &amp;</span>
+              <span class="brand-subname">Builders Bahawalpur</span>
+              <span class="brand-tagline">Strong Foundation....Solid Heights</span>
+            </div>
+          </div>
+          <button class="sidebar-close-btn" id="sidebar-close-btn" aria-label="Close Sidebar">&times;</button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav">
+          <div class="sidebar-label">Navigation</div>
+          
+          <button class="nav-tab active" data-tab="dashboard">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span data-i18n="nav.dashboard">Dashboard</span>
+          </button>
+
+          <button class="nav-tab" data-tab="cashbook">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+              <circle cx="6" cy="15" r="1"></circle>
+            </svg>
+            <span data-i18n="nav.cashbook">Cash Book</span>
+          </button>
+
+          <button class="nav-tab" data-tab="ledger">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              <line x1="9" y1="7" x2="15" y2="7"></line>
+              <line x1="9" y1="11" x2="13" y2="11"></line>
+            </svg>
+            <span data-i18n="nav.ledger">Main Ledger</span>
+          </button>
+
+          <button class="nav-tab" data-tab="accounts">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span data-i18n="nav.accounts">Accounts</span>
+          </button>
+
+          <button class="nav-tab" data-tab="trialbalance">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v18"></path>
+              <path d="M3 7h18"></path>
+              <path d="M6 7l-3 7h6l-3-7z"></path>
+              <path d="M18 7l-3 7h6l-3-7z"></path>
+            </svg>
+            <span data-i18n="nav.trialbalance">Trial Balance</span>
+          </button>
+
+          <button class="nav-tab" data-tab="reports">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span data-i18n="nav.reports">Reports</span>
+          </button>
+
+          <button class="nav-tab" data-tab="workers">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span data-i18n="nav.workers">Worker Payments</span>
+          </button>
+
+          <button class="nav-tab" data-tab="guide" id="nav-tab-guide">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              <line x1="9" y1="8" x2="15" y2="8"></line>
+              <line x1="9" y1="12" x2="15" y2="12"></line>
+              <line x1="9" y1="16" x2="13" y2="16"></line>
+            </svg>
+            <span data-i18n="nav.guide">User Guide</span>
+          </button>
+
+          <!-- Sites with Sub-children (at the very bottom) -->
+          <div class="nav-group" id="nav-group-sites">
+            <button class="nav-tab nav-tab-parent" data-tab="sites" id="nav-tab-sites">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 512.133 512.133" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M402.199 436.842h60.25v59.995h-60.25zM402.199 314.157h60.25v61.679h-60.25zM281.699 436.842h120.5v59.995h-120.5zM161.199 436.842h120.5v59.995h-120.5zM341.949 375.836h120.5v61.005h-120.5zM221.449 375.836h120.5v61.005h-120.5zM281.699 314.157h120.5v61.679h-120.5zM341.949 252.815h120.5v61.342h-120.5zM375.494 104.833v-55.65h70.046v112.86"></path>
+                <path d="M462.174 246.995v250.138H49.96V246.995M15.067 198.545v47.531h40.175L256.067 98.418l196.707 147.658h44.293v-45.068l-241-182.248z"></path>
+              </svg>
+              <span data-i18n="nav.sites">Sites</span>
+              <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="nav-sub-list" id="nav-sub-sites">
+              <button class="nav-sub-item" id="nav-sub-all-sites" data-i18n="nav.all_sites">All Sites</button>
+              <button class="nav-sub-item" id="nav-sub-create-site" data-i18n="nav.create_site">Create Site</button>
+            </div>
+          </div>
+
+          <!-- Financial Summary with Sub-items (Revenue, Expenses, Cash Flow) below Sites -->
+          <div class="nav-group" id="nav-group-summary">
+            <button type="button" class="nav-tab nav-tab-parent" data-tab="summary-toggle" id="nav-tab-summary" aria-expanded="false">
+              <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+              <span data-i18n="nav.summary">Financial Summary</span>
+              <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="nav-sub-list" id="nav-sub-summary">
+              <button type="button" class="nav-sub-item" id="nav-sub-revenue" data-subtab="revenue" data-i18n="nav.revenue">Revenue</button>
+              <button type="button" class="nav-sub-item" id="nav-sub-expenses" data-subtab="expenses" data-i18n="nav.expenses">Expenses</button>
+              <button type="button" class="nav-sub-item" id="nav-sub-cashflow" data-subtab="cashflow" data-i18n="nav.cashflow">Cash Flow</button>
+            </div>
+          </div>
+        </nav>
+      </aside>
+
+      <!-- Sidebar Overlay for Mobile -->
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+      <!-- Main Content Area -->
+      <main class="main-container">
+        <!-- Top Bar (left to right: SITE DROPDOWN, search box, Light/Dark toggle, Export, New entry) -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+
+            <!-- SITE DROPDOWN BUTTON (Main feature: first item) -->
+            <div class="site-dropdown-wrapper">
+              <button class="site-dropdown-trigger" id="site-dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+                <span class="site-dropdown-icon">
+                  <svg width="16" height="16" viewBox="0 0 512.133 512.133" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M402.199 436.842h60.25v59.995h-60.25zM402.199 314.157h60.25v61.679h-60.25zM281.699 436.842h120.5v59.995h-120.5zM161.199 436.842h120.5v59.995h-120.5zM341.949 375.836h120.5v61.005h-120.5zM221.449 375.836h120.5v61.005h-120.5zM281.699 314.157h120.5v61.679h-120.5zM341.949 252.815h120.5v61.342h-120.5zM375.494 104.833v-55.65h70.046v112.86"></path>
+                    <path d="M462.174 246.995v250.138H49.96V246.995M15.067 198.545v47.531h40.175L256.067 98.418l196.707 147.658h44.293v-45.068l-241-182.248z"></path>
+                  </svg>
+                </span>
+                <span class="site-dropdown-text" id="site-dropdown-selected-label">All sites</span>
+                <svg class="site-dropdown-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div class="site-dropdown-menu" id="site-dropdown-menu" role="listbox">
+                <div class="site-option active" data-site="all" role="option">
+                  <span class="option-chip">ALL</span>
+                  <div class="option-info">
+                    <strong>All sites</strong>
+                    <small>Entire consolidated business</small>
+                  </div>
+                </div>
+                <div class="site-option" data-site="main" role="option">
+                  <span class="option-chip">MAIN</span>
+                  <div class="option-info">
+                    <strong>Main / Head Office</strong>
+                    <small>Central company accounts & project income</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Date & Time Badge (Pakistan Standard Time - PKT) / Global Working Date Selector -->
+            <div class="topbar-datetime-badge" id="topbar-datetime-badge" title="Click to lock Global Working Date" style="cursor: pointer;">
+              <input type="date" id="topbar-global-datepicker" style="position: absolute; opacity: 0; pointer-events: none; width: 0; height: 0;" />
+              <div class="dt-icon-wrap" id="topbar-dt-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <span class="dt-date" id="topbar-live-date">--</span>
+              <span class="dt-divider" id="topbar-dt-divider">&bull;</span>
+              <div class="dt-icon-wrap" id="topbar-clock-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <span class="dt-time" id="topbar-live-time">--</span>
+              <span class="dt-pulse" id="topbar-live-pulse" title="Live PKT"></span>
+              <button type="button" class="topbar-reset-date-btn" id="topbar-reset-date-btn" style="display: none; background: rgba(5, 158, 222, 0.12); border: 1px solid rgba(5, 158, 222, 0.35); padding: 2px 7px; margin-left: 6px; font-size: 11px; font-weight: 700; color: var(--ac); cursor: pointer; border-radius: 4px;" title="Reset to Live Today">
+                ✕ Reset
+              </button>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <!-- Light/Dark Toggle Button -->
+            <button class="icon-btn theme-toggle-btn" id="theme-toggle-btn" title="Switch to Dark" aria-label="Switch to Dark">
+              <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <svg class="moon-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+
+            <!-- Language Toggle Button (English / Urdu) -->
+            <button class="btn btn-outline lang-toggle-btn" id="lang-toggle-btn" title="Switch Language / زبان تبدیل کریں" aria-label="Switch Language (English / Urdu)" style="padding: 0 11px; height: 38px; font-weight: 700; font-size: 12.5px; display: inline-flex; align-items: center; gap: 4px; border-radius: var(--r-ctrl);">
+              <span class="lang-badge lang-en active">EN</span>
+              <span style="opacity: 0.35; font-weight: 400;">/</span>
+              <span class="lang-badge lang-ur">اردو</span>
+            </button>
+
+            <!-- Export Button -->
+            <button class="btn btn-outline" id="topbar-export-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="topbar.export">Export</span>
+            </button>
+
+            <!-- Brand Blue "New entry" Button -->
+            <button class="btn btn-orange-hero" id="topbar-new-entry-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span data-i18n="topbar.new_entry">New entry</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Dynamic Content Body -->
+        <div class="content-scroll" id="content-scroll">
+          <!-- Rendered views will mount here -->
+          <div id="main-view-container"></div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <!-- Toast Notification Host -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Core App JS -->
+    <script type="module" src="/src/js/app.js"></script>
+
+    <!-- Authentication Gatekeeper Module -->
+    <script type="module" src="/src/js/auth.js"></script>
+  </body>
+</html>

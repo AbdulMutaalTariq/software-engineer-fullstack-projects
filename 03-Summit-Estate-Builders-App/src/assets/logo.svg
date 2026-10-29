@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500' width='512' height='512'>
+  <!-- 1. Background Skyscrapers (Grey Tones) -->
+  <g id='skyscrapers'>
+    <!-- Center Tower (Tallest) -->
+    <polygon points='215,85 250,55 250,265 215,265' fill='#9E9E9E' />
+    <polygon points='250,55 272,75 272,265 250,265' fill='#757575' />
+
+    <!-- Left Tower -->
+    <polygon points='175,160 205,132 205,265 175,265' fill='#BDBDBD' />
+    <polygon points='205,132 216,145 216,265 205,265' fill='#9E9E9E' />
+
+    <!-- Right Tower -->
+    <polygon points='272,130 300,110 300,265 272,265' fill='#9E9E9E' />
+    <polygon points='300,110 315,125 315,265 300,265' fill='#757575' />
+  </g>
+
+  <!-- 2. Circular Outer Ring (Cyan Blue) -->
+  <path d='M 95,335 A 195,195 0 1,1 415,310' fill='none' stroke='#00A3E0' stroke-width='34' stroke-linecap='round' />
+
+  <!-- 3. Left House (Deep Blue #0052A3) -->
+  <g id='left-house'>
+    <!-- Chimney on right slope -->
+    <rect x='192' y='198' width='16' height='36' fill='#0052A3' rx='1' />
+    <!-- Gable Roof -->
+    <polygon points='85,296 160,202 240,296 215,296 160,226 110,296' fill='#0052A3' />
+    <polygon points='110,296 160,226 215,296' fill='#FFFFFF' />
+    <!-- 4-Pane Window (2x2 Grid) -->
+    <rect x='139' y='256' width='15' height='15' fill='#000000' rx='1' />
+    <rect x='158' y='256' width='15' height='15' fill='#000000' rx='1' />
+    <rect x='139' y='275' width='15' height='15' fill='#000000' rx='1' />
+    <rect x='158' y='275' width='15' height='15' fill='#000000' rx='1' />
+  </g>
+
+  <!-- 4. Right House (Cyan Blue #00A3E0) - In Front -->
+  <g id='right-house'>
+    <!-- Chimney on left slope -->
+    <rect x='280' y='205' width='16' height='36' fill='#00A3E0' rx='1' />
+    <!-- Gable Roof -->
+    <polygon points='195,298 305,202 400,296 372,296 305,230 222,298' fill='#00A3E0' />
+    <polygon points='222,298 305,230 372,296' fill='#FFFFFF' />
+    <!-- 2 Horizontal Slit Windows -->
+    <rect x='318' y='256' width='28' height='10' fill='#000000' rx='1' />
+    <rect x='318' y='272' width='28' height='10' fill='#000000' rx='1' />
+  </g>
+
+  <!-- 5. Bottom Dynamic Waves (Cyan Blue & Deep Blue Ribbon Swooshes) -->
+  <g id='waves'>
+    <!-- Upper Cyan Wave -->
+    <path d='M 55,338 C 110,312 200,332 300,314 C 370,302 430,285 470,260 C 440,298 375,335 298,345 C 200,356 110,362 55,338 Z' fill='#00A3E0' />
+
+    <!-- Lower Deep Blue Cradle Wave -->
+    <path d='M 65,358 C 135,398 220,455 320,438 C 385,425 432,385 460,340 C 420,388 350,420 290,420 C 200,420 125,380 65,358 Z' fill='#0052A3' />
+  </g>
+</svg>
